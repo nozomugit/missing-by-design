@@ -1,0 +1,12 @@
+column,type,description
+id,string,Unique row identifier; not a model feature
+group,int,Simulation group 0 majority or 1 minority
+x1,float,Synthetic continuous covariate
+x2,float,Synthetic continuous covariate
+x3,float,Synthetic continuous covariate
+x4,float,Synthetic continuous covariate with missingness
+x5,float,Synthetic continuous covariate
+x6,float,Synthetic continuous covariate with missingness
+x7,float,Synthetic continuous covariate
+x8,float,Synthetic continuous covariate with missingness
+target,float,Continuous measurement to impute; blank when hidden
